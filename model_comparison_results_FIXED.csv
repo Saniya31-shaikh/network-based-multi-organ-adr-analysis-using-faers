@@ -1,0 +1,5 @@
+Model,Accuracy,ROC_AUC,PR_AUC,F1,Precision,Recall
+Logistic Regression,0.575,0.6168,0.7801,0.6505,0.7664,0.565
+XGBoost Baseline,0.5782,0.6362,0.7919,0.645,0.7847,0.5475
+XGBoost Network Model,0.6697,0.7169,0.8437,0.745,0.8105,0.6893
+XGBoost Network (no sex_UNK),0.6693,0.7166,0.8436,0.7442,0.8114,0.6873

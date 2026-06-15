@@ -1,0 +1,342 @@
+DEMO25Q4.txt
+📌 Columns in the dataset:
+['primaryid', 'caseid', 'caseversion', 'i_f_code', 'event_dt', 'mfr_dt', 'init_fda_dt', 'fda_dt', 'rept_cod', 'auth_num', 'mfr_num', 'mfr_sndr', 'lit_ref', 'age', 'age_cod', 'age_grp', 'sex', 'e_sub', 'wt', 'wt_cod', 'rept_dt', 'to_mfr', 'occp_cod', 'reporter_country', 'occr_country']
+
+📊 First 20 rows:
+     primaryid    caseid  caseversion i_f_code    event_dt  ...   rept_dt  to_mfr  occp_cod reporter_country occr_country
+0    100324053  10032405            3        F         NaN  ...  20251120     NaN       NaN               CA          NaN
+1   1012809821  10128098           21        F  20140219.0  ...  20251010     NaN        MD               CA           CA
+2    101406268  10140626            8        F  20120301.0  ...  20251007     NaN        CN               US           US
+3    101515934  10151593            4        F         NaN  ...  20251020     NaN        HP               EU           EU
+4   1016133068  10161330           68        F         NaN  ...  20251009     NaN        CN               CA           CA
+5    102069944  10206994            4        F  20100101.0  ...  20251030     NaN        MD               EU           EU
+6    102776502  10277650            2        F         NaN  ...  20251027     NaN        MD               EU           EU
+7   1027943313  10279433           13        F  20140301.0  ...  20251211     NaN       NaN               CA           CA
+8   1030118212  10301182           12        F  20000101.0  ...  20251107     NaN        CN               US           US
+9    103342592  10334259            2        F         NaN  ...  20251128     NaN       NaN               US           US
+10   103980153  10398015            3        F  20140701.0  ...  20251022     NaN       NaN               US           US
+11   104142445  10414244            5        F  20141106.0  ...  20251114     NaN        HP               CA           CA
+12   104230869  10423086            9        F         NaN  ...  20251018     NaN        HP               EU           EU
+13   104268123  10426812            3        F         NaN  ...  20251013     NaN        LW               US           US
+14  1044638223  10446382           23        F  20140801.0  ...  20251126     NaN        MD               CA           CA
+15   104491095  10449109            5        F  20140501.0  ...  20251110     NaN        MD               JP           JP
+16  1046045543  10460455           43        F  20140101.0  ...  20251022     NaN        HP               CA           CA
+17   104660983  10466098            3        F         NaN  ...  20251208     NaN        CN               GB           GB
+18   104750585  10475058            5        F         NaN  ...  20251112     NaN        MD               EU           EU
+19   104751644  10475164            4        F         NaN  ...  20251113     NaN        MD               EU           EU
+
+[20 rows x 25 columns]
+
+📈 Dataset Info:
+<class 'pandas.DataFrame'>
+RangeIndex: 385288 entries, 0 to 385287
+Data columns (total 25 columns):
+ #   Column            Non-Null Count   Dtype  
+---  ------            --------------   -----  
+ 0   primaryid         385288 non-null  int64  
+ 1   caseid            385288 non-null  int64  
+ 2   caseversion       385288 non-null  int64  
+ 3   i_f_code          385288 non-null  str    
+ 4   event_dt          172235 non-null  float64
+ 5   mfr_dt            385288 non-null  int64  
+ 6   init_fda_dt       385288 non-null  int64  
+ 7   fda_dt            385288 non-null  int64  
+ 8   rept_cod          385288 non-null  str    
+ 9   auth_num          36225 non-null   str    
+ 10  mfr_num           372910 non-null  str    
+ 11  mfr_sndr          385288 non-null  str    
+ 12  lit_ref           32915 non-null   str    
+ 13  age               237492 non-null  float64
+ 14  age_cod           237504 non-null  str    
+ 15  age_grp           140486 non-null  str    
+ 16  sex               306218 non-null  str    
+ 17  e_sub             385288 non-null  str    
+ 18  wt                64665 non-null   float64
+ 19  wt_cod            64665 non-null   str    
+ 20  rept_dt           385288 non-null  int64  
+ 21  to_mfr            11457 non-null   str    
+ 22  occp_cod          308170 non-null  str    
+ 23  reporter_country  385287 non-null  str    
+ 24  occr_country      355913 non-null  str    
+dtypes: float64(3), int64(7), str(15)
+memory usage: 73.5 MB
+None
+
+
+DRUG25Q4.txt
+📌 Columns in the dataset:
+['primaryid', 'caseid', 'drug_seq', 'role_cod', 'drugname', 'prod_ai', 'val_vbm', 'route', 'dose_vbm', 'cum_dose_chr', 'cum_dose_unit', 'dechal', 'rechal', 'lot_num', 'exp_dt', 'nda_num', 'dose_amt', 'dose_unit', 'dose_form', 'dose_freq']
+
+📊 First 20 rows:
+     primaryid    caseid  drug_seq role_cod  ... dose_amt dose_unit            dose_form dose_freq
+0    100324053  10032405         1       PS  ...      NaN       NaN                  NaN        QD
+1    100324053  10032405         2       SS  ...      NaN       NaN                  NaN       NaN
+2    100324053  10032405         3       SS  ...      NaN       NaN                  NaN       NaN
+3    100324053  10032405         4       SS  ...      NaN       NaN                  NaN       NaN
+4    100324053  10032405         5       SS  ...      NaN       NaN                  NaN       NaN
+5    100324053  10032405         6        C  ...      NaN       NaN                  NaN       NaN
+6   1012809821  10128098         1       PS  ...    225.0        MG  INJECTION, SOLUTION       QOW
+7   1012809821  10128098         2       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+8   1012809821  10128098         3       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+9   1012809821  10128098         4       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+10  1012809821  10128098         5       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+11  1012809821  10128098         6       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+12  1012809821  10128098         7       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+13  1012809821  10128098         8       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+14  1012809821  10128098         9       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+15  1012809821  10128098        10       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+16  1012809821  10128098        11       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+17  1012809821  10128098        12       SS  ...      NaN       NaN  INJECTION, SOLUTION       NaN
+18  1012809821  10128098        13       SS  ...    300.0        MG  INJECTION, SOLUTION       NaN
+19  1012809821  10128098        14       SS  ...    300.0        MG  INJECTION, SOLUTION       NaN
+
+[20 rows x 20 columns]
+
+📈 Dataset Info:
+<class 'pandas.DataFrame'>
+RangeIndex: 1815349 entries, 0 to 1815348
+Data columns (total 20 columns):
+ #   Column         Dtype  
+---  ------         -----  
+ 0   primaryid      int64  
+ 1   caseid         int64  
+ 2   drug_seq       int64  
+ 3   role_cod       str    
+ 4   drugname       str    
+ 5   prod_ai        str    
+ 6   val_vbm        int64  
+ 7   route          str    
+ 8   dose_vbm       str    
+ 9   cum_dose_chr   float64
+ 10  cum_dose_unit  str    
+ 11  dechal         str    
+ 12  rechal         str    
+ 13  lot_num        str    
+ 14  exp_dt         float64
+ 15  nda_num        float64
+ 16  dose_amt       float64
+ 17  dose_unit      str    
+ 18  dose_form      str    
+ 19  dose_freq      str    
+dtypes: float64(4), int64(4), str(12)
+memory usage: 277.0 MB
+None
+
+
+INDI25Q4.txt
+📌 Columns in the dataset:
+['primaryid', 'caseid', 'indi_drug_seq', 'indi_pt']
+
+📊 First 20 rows:
+     primaryid    caseid  indi_drug_seq                                   indi_pt
+0    100324053  10032405              1                    Antibiotic prophylaxis
+1    100324053  10032405              2                              Immunisation
+2    100324053  10032405              3                              Immunisation
+3    100324053  10032405              4                              Immunisation
+4    100324053  10032405              5                              Immunisation
+5    100324053  10032405              6       Product used for unknown indication
+6   1012809821  10128098              1                                    Asthma
+7    101406268  10140626              1                             Contraception
+8    101515934  10151593              1                     Antiviral prophylaxis
+9    101515934  10151593              3  Prophylaxis against transplant rejection
+10   101515934  10151593              4  Prophylaxis against transplant rejection
+11   101515934  10151593              5  Prophylaxis against transplant rejection
+12   101515934  10151593              6  Prophylaxis against transplant rejection
+13  1016133068  10161330              1                      Rheumatoid arthritis
+14  1016133068  10161330             72            Intraocular pressure increased
+15  1016133068  10161330             73       Product used for unknown indication
+16  1016133068  10161330             74       Product used for unknown indication
+17  1016133068  10161330             75                                  Glaucoma
+18  1016133068  10161330             76       Product used for unknown indication
+19  1016133068  10161330             77       Product used for unknown indication
+
+📈 Dataset Info:
+<class 'pandas.DataFrame'>
+RangeIndex: 1168789 entries, 0 to 1168788
+Data columns (total 4 columns):
+ #   Column         Non-Null Count    Dtype
+---  ------         --------------    -----
+ 0   primaryid      1168789 non-null  int64
+ 1   caseid         1168789 non-null  int64
+ 2   indi_drug_seq  1168789 non-null  int64
+ 3   indi_pt        1168789 non-null  str  
+dtypes: int64(3), str(1)
+memory usage: 35.7 MB
+None
+
+
+OUTC25Q4.txt
+✅ File Loaded Successfully!
+
+📌 Columns in the dataset:
+['primaryid', 'caseid', 'outc_cod']
+
+📊 First 20 rows:
+     primaryid    caseid outc_cod
+0    100324053  10032405       DE
+1    100324053  10032405       OT
+2   1012809821  10128098       OT
+3    101406268  10140626       HO
+4    101406268  10140626       OT
+5    101515934  10151593       HO
+6   1016133068  10161330       OT
+7    102069944  10206994       DE
+8    102069944  10206994       OT
+9    102776502  10277650       HO
+10   102776502  10277650       OT
+11  1027943313  10279433       OT
+12  1030118212  10301182       OT
+13   103342592  10334259       OT
+14   103980153  10398015       HO
+15   103980153  10398015       OT
+16   103980153  10398015       LT
+17   104142445  10414244       OT
+18   104230869  10423086       DS
+19   104230869  10423086       HO
+
+📈 Dataset Info:
+<class 'pandas.DataFrame'>
+RangeIndex: 289721 entries, 0 to 289720
+Data columns (total 3 columns):
+ #   Column     Non-Null Count   Dtype
+---  ------     --------------   -----
+ 0   primaryid  289721 non-null  int64
+ 1   caseid     289721 non-null  int64
+ 2   outc_cod   289721 non-null  str  
+dtypes: int64(2), str(1)
+memory usage: 6.6 MB
+None
+
+
+REAC25Q4.txt
+✅ File Loaded Successfully!
+
+📌 Columns in the dataset:
+['primaryid', 'caseid', 'pt', 'drug_rec_act']
+
+📊 First 20 rows:
+     primaryid    caseid                                     pt drug_rec_act
+0    100324053  10032405                       Drug ineffective          NaN
+1    100324053  10032405                        Drug resistance          NaN
+2    100324053  10032405                Meningitis pneumococcal          NaN
+3   1012809821  10128098                Injection site reaction          NaN
+4   1012809821  10128098  General physical health deterioration          NaN
+5   1012809821  10128098                       Chest discomfort          NaN
+6   1012809821  10128098          Sensitivity to weather change          NaN
+7   1012809821  10128098                                Fatigue          NaN
+8   1012809821  10128098                              Dysphonia          NaN
+9   1012809821  10128098                               Wheezing          NaN
+10  1012809821  10128098                                   Pain          NaN
+11  1012809821  10128098                              Influenza          NaN
+12  1012809821  10128098                       Productive cough          NaN
+13  1012809821  10128098                        Nasopharyngitis          NaN
+14  1012809821  10128098                       Weight decreased          NaN
+15  1012809821  10128098                       Nasal congestion          NaN
+16  1012809821  10128098                        Hypoventilation          NaN
+17  1012809821  10128098            Incorrect dose administered          NaN
+18  1012809821  10128098            Product dose omission issue          NaN
+19  1012809821  10128098                                Illness          NaN
+
+📈 Dataset Info:
+<class 'pandas.DataFrame'>
+RangeIndex: 1349105 entries, 0 to 1349104
+Data columns (total 4 columns):
+ #   Column        Non-Null Count    Dtype
+---  ------        --------------    -----
+ 0   primaryid     1349105 non-null  int64
+ 1   caseid        1349105 non-null  int64
+ 2   pt            1349105 non-null  str  
+ 3   drug_rec_act  1724 non-null     str  
+dtypes: int64(2), str(2)
+memory usage: 41.2 MB
+None
+
+
+RPSR25Q4.txt
+✅ File Loaded Successfully!
+
+📌 Columns in the dataset:
+['primaryid', 'caseid', 'rpsr_cod']
+
+📊 First 20 rows:
+    primaryid    caseid rpsr_cod
+0   258691631  25869163       HP
+1   258692071  25869207       HP
+2   258692081  25869208       HP
+3   258692351  25869235       HP
+4   258692761  25869276       HP
+5   258692781  25869278       HP
+6   258692971  25869297      CSM
+7   258693871  25869387       HP
+8   258693911  25869391      CSM
+9   258698591  25869859      CSM
+10  258698651  25869865      CSM
+11  258698971  25869897      CSM
+12  258699011  25869901      CSM
+13  258699201  25869920      CSM
+14  258699331  25869933      CSM
+15  258699571  25869957      CSM
+16  258699691  25869969       HP
+17  258699701  25869970      CSM
+18  258699711  25869971       HP
+19  258699721  25869972       HP
+
+📈 Dataset Info:
+<class 'pandas.DataFrame'>
+RangeIndex: 10694 entries, 0 to 10693
+Data columns (total 3 columns):
+ #   Column     Non-Null Count  Dtype
+---  ------     --------------  -----
+ 0   primaryid  10694 non-null  int64
+ 1   caseid     10694 non-null  int64
+ 2   rpsr_cod   10694 non-null  str  
+dtypes: int64(2), str(1)
+memory usage: 250.8 KB
+None
+
+
+THER25Q4.txt
+✅ File Loaded Successfully!
+
+📌 Columns in the dataset:
+['primaryid', 'caseid', 'dsg_drug_seq', 'start_dt', 'end_dt', 'dur', 'dur_cod']
+
+📊 First 20 rows:
+     primaryid    caseid  dsg_drug_seq    start_dt      end_dt    dur dur_cod
+0   1012809821  10128098             1  20140203.0         NaN    NaN     NaN
+1   1012809821  10128098             2  20140219.0         NaN    NaN     NaN
+2   1012809821  10128098             3  20140306.0         NaN    NaN     NaN
+3   1012809821  10128098             4  20140319.0         NaN    NaN     NaN
+4   1012809821  10128098             5  20140402.0         NaN    NaN     NaN
+5   1012809821  10128098             6  20140416.0         NaN    NaN     NaN
+6   1012809821  10128098             7  20150401.0         NaN    NaN     NaN
+7   1012809821  10128098             8  20141029.0         NaN    NaN     NaN
+8   1012809821  10128098             9  20141113.0         NaN    NaN     NaN
+9   1012809821  10128098            10  20150824.0         NaN    NaN     NaN
+10  1012809821  10128098            11  20151214.0         NaN    NaN     NaN
+11  1012809821  10128098            12  20160222.0         NaN    NaN     NaN
+12  1012809821  10128098            13  20170826.0         NaN    NaN     NaN
+13  1012809821  10128098            14  20180102.0         NaN    NaN     NaN
+14  1012809821  10128098            15  20191217.0         NaN    NaN     NaN
+15  1012809821  10128098            16  20230214.0         NaN    NaN     NaN
+16   101406268  10140626             1  20101118.0  20120308.0  477.0     DAY
+17  1016133068  10161330             1  20120802.0  20130509.0  281.0     DAY
+18  1016133068  10161330             2  20130606.0  20130606.0    NaN     NaN
+19  1016133068  10161330             3  20130704.0  20130829.0   57.0     DAY
+
+📈 Dataset Info:
+<class 'pandas.DataFrame'>
+RangeIndex: 454746 entries, 0 to 454745
+Data columns (total 7 columns):
+ #   Column        Non-Null Count   Dtype  
+---  ------        --------------   -----  
+ 0   primaryid     454746 non-null  int64  
+ 1   caseid        454746 non-null  int64  
+ 2   dsg_drug_seq  454746 non-null  int64  
+ 3   start_dt      413768 non-null  float64
+ 4   end_dt        194208 non-null  float64
+ 5   dur           154602 non-null  float64
+ 6   dur_cod       154959 non-null  str    
+dtypes: float64(3), int64(3), str(1)
+memory usage: 24.3 MB
+None

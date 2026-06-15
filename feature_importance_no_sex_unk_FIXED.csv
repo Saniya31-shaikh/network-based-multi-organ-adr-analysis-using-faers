@@ -1,0 +1,12 @@
+Feature,Importance
+poly,0.15508594
+std_drug_degree,0.10990608
+age_missing,0.10156875
+avg_drug_degree,0.09772944
+max_drug_pagerank,0.09438876
+max_drug_degree,0.093826175
+sex_F,0.092284046
+avg_drug_pagerank,0.07742055
+sex_M,0.06623984
+std_drug_pagerank,0.06549515
+age,0.046055205

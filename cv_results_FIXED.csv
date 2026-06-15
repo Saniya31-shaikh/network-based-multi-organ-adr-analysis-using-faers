@@ -1,0 +1,4 @@
+Model,CV_AUC_Mean,CV_AUC_Std,Test_AUC,CV_vs_Test_Diff
+Logistic Regression,0.6166,0.0024,0.6168,-0.0002
+XGBoost Baseline,0.6346,0.0021,0.6362,-0.0016
+XGBoost Network,0.7139,0.0006,0.7169,-0.003
